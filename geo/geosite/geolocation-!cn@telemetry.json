@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "incoming.telemetry.mozilla.org",
+        "incoming-telemetry.thunderbird.net",
+        "applicationinsights.io",
+        "applicationinsights.net",
+        "aria.ms",
+        "data.microsoft.com",
+        "telemetry.microsoft.com",
+        "dc.services.visualstudio.com",
+        "rt.services.visualstudio.com",
+        "in.applicationinsights.azure.com",
+        "dc.applicationinsights.azure.com",
+        "live.applicationinsights.azure.com",
+        "cafe.github.com",
+        "collector.github.com",
+        "copilot-telemetry-service.githubusercontent.com",
+        "copilot-telemetry.githubusercontent.com",
+        "firebaselogging-pa.googleapis.com",
+        "firebaselogging.googleapis.com",
+        "adobestats.io",
+        "http-intake.logs.us5.datadoghq.com",
+        "o1158394.ingest.us.sentry.io",
+        "akstat.io",
+        "cloudflareinsights.com",
+        "sentry.ppy.sh",
+        "paypalbeacon.com",
+        "ffbbbdc6d3c353211fe2ba39c9f744cd.com",
+        "ffe390afd658c19dcbf707e0597b846d.de"
+      ],
+      "domain_suffix": [
+        ".applicationinsights.io",
+        ".applicationinsights.net",
+        ".aria.ms",
+        ".data.microsoft.com",
+        ".telemetry.microsoft.com",
+        ".in.applicationinsights.azure.com",
+        ".cafe.github.com",
+        ".collector.github.com",
+        ".adobestats.io",
+        ".akstat.io",
+        ".cloudflareinsights.com",
+        ".paypalbeacon.com",
+        ".ffbbbdc6d3c353211fe2ba39c9f744cd.com",
+        ".ffe390afd658c19dcbf707e0597b846d.de"
+      ]
+    }
+  ]
+}
