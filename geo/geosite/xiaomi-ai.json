@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "miaibox.com",
+        "xiaoaiassist.com",
+        "xiaomimimo.com",
+        "mimo.mi.com",
+        "mimo.xiaomi.com"
+      ],
+      "domain_suffix": [
+        ".miaibox.com",
+        ".xiaoaiassist.com",
+        ".xiaomimimo.com",
+        ".mimo.mi.com",
+        ".mimo.xiaomi.com"
+      ]
+    }
+  ]
+}

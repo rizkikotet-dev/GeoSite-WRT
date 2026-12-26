@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "redditmail.com",
+        "reddit.com",
+        "redditblog.com",
+        "reddithelp.com",
+        "redditinc.com",
+        "redd.it",
+        "redditmedia.com",
+        "redditspace.com",
+        "redditstatic.com",
+        "redditstatus.com",
+        "reddituploads.com",
+        "reddit.app.link",
+        "reddit.map.fastly.net"
+      ],
+      "domain_suffix": [
+        ".redditmail.com",
+        ".reddit.com",
+        ".redditblog.com",
+        ".reddithelp.com",
+        ".redditinc.com",
+        ".redd.it",
+        ".redditmedia.com",
+        ".redditspace.com",
+        ".redditstatic.com",
+        ".redditstatus.com",
+        ".reddituploads.com",
+        ".reddit.app.link",
+        ".reddit.map.fastly.net"
+      ]
+    }
+  ]
+}
