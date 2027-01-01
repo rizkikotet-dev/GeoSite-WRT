@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "ffbbbdc6d3c353211fe2ba39c9f744cd.com",
+        "ffe390afd658c19dcbf707e0597b846d.de",
+        "firebaselogging-pa.googleapis.com",
+        "firebaselogging.googleapis.com",
+        "applicationinsights.io",
+        "applicationinsights.net",
+        "aria.ms",
+        "data.microsoft.com",
+        "telemetry.microsoft.com",
+        "cafe.github.com",
+        "collector.github.com",
+        "copilot-telemetry-service.githubusercontent.com",
+        "copilot-telemetry.githubusercontent.com",
+        "dc.services.visualstudio.com",
+        "rt.services.visualstudio.com",
+        "applicationinsights.azure.com",
+        "incoming.telemetry.mozilla.org",
+        "incoming-telemetry.thunderbird.net",
+        "adobestats.io",
+        "analytics-sg.tiktok.com",
+        "analytics.tiktok.com",
+        "sentry.ppy.sh",
+        "stats.wordpress.com",
+        "stats.wp.com",
+        "http-intake.logs.us5.datadoghq.com",
+        "o1158394.ingest.us.sentry.io",
+        "paypalbeacon.com",
+        "akstat.io",
+        "cloudflareinsights.com"
+      ],
+      "domain_suffix": [
+        ".ffbbbdc6d3c353211fe2ba39c9f744cd.com",
+        ".ffe390afd658c19dcbf707e0597b846d.de",
+        ".applicationinsights.io",
+        ".applicationinsights.net",
+        ".aria.ms",
+        ".data.microsoft.com",
+        ".telemetry.microsoft.com",
+        ".cafe.github.com",
+        ".collector.github.com",
+        ".applicationinsights.azure.com",
+        ".adobestats.io",
+        ".analytics-sg.tiktok.com",
+        ".analytics.tiktok.com",
+        ".paypalbeacon.com",
+        ".akstat.io",
+        ".cloudflareinsights.com"
+      ]
+    }
+  ]
+}

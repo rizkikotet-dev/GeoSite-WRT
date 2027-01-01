@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "roborock.com",
+        "roborock.jp",
+        "roborock.sg",
+        "roborock.tw",
+        "rockrobo.com",
+        "rockrobo.net",
+        "roborock.com.tw",
+        "roborock.com.ua",
+        "roborock.com.ru",
+        "roborock.cn",
+        "rockrobo.cn"
+      ],
+      "domain_suffix": [
+        ".roborock.com",
+        ".roborock.jp",
+        ".roborock.sg",
+        ".roborock.tw",
+        ".rockrobo.com",
+        ".rockrobo.net",
+        ".roborock.com.tw",
+        ".roborock.com.ua",
+        ".roborock.com.ru",
+        ".roborock.cn",
+        ".rockrobo.cn"
+      ]
+    }
+  ]
+}

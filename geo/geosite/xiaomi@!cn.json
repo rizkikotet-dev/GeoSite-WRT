@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "xiaomiauto.com",
+        "c.mi.com",
+        "global.market.xiaomi.com"
+      ],
+      "domain_suffix": [
+        ".xiaomiauto.com",
+        ".c.mi.com",
+        ".global.market.xiaomi.com"
+      ]
+    }
+  ]
+}

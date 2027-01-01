@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "domain": [
+        "o30969.ingest.us.sentry.io",
+        "log.dzen.ru",
+        "stats.vk-portal.net",
+        "analytics-sg.tiktok.com",
+        "analytics.tiktok.com"
+      ],
+      "domain_suffix": [
+        ".log.dzen.ru",
+        ".analytics-sg.tiktok.com",
+        ".analytics.tiktok.com"
+      ]
+    }
+  ]
+}
